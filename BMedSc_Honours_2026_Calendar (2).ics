@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BMedSc Honours 2026//Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:BMedSc Honours 2026 Calendar
+X-WR-TIMEZONE:Africa/Johannesburg
+BEGIN:VEVENT
+UID:registration-2026@honours.local
+DTSTART:20260209
+SUMMARY:Registration & Orientation
+COLOR:#FFB6C1
+END:VEVENT
+END:VCALENDAR
